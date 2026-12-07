@@ -29,6 +29,10 @@ _Projects I currently support and use._
 - **[portal](https://github.com/omidz4t/portal)**  
   Bidirectional Telegram ↔ Delta Chat bridge for text, stickers, GIFs, images, and short video. [[site](https://omidz4t.github.io/portal)] [[releases](https://github.com/omidz4t/portal/releases)]
 
+#### **Tools**
+- **[madbench](https://github.com/omidz4t/madbench)**  
+  Reproducible end-to-end benchmarking suite, telemetry, and capacity/cost modeling for Madmail vs Chatmail Relay. [[site](https://omidz4t.github.io/madbench/)]
+
 ---
 
 ### 🟡 Early Stage

@@ -9,6 +9,10 @@ Part of **[the-mad-org](https://github.com/themadorg)**, currently working on **
 ### 🟢 Maintaining
 _Projects I currently support and use._
 
+#### **Clients**
+- **[deltagram](https://github.com/omidz4t/deltagram)**  
+  Native Qt desktop client combining Delta Chat (Chatmail Core) and Telegram accounts with WebXDC, animated stickers, GIFs, and Linux/macOS releases. [[releases](https://github.com/omidz4t/deltagram/releases)]
+
 #### **WebXDC Apps**
 - **[xeditor](https://github.com/omidz4t/xeditor)**  
   Collaborative markdown editor for WebXDC (Svelte, Yjs). [[site](https://omidz4t.github.io/xeditor)] [[releases](https://github.com/omidz4t/xeditor/releases)]
